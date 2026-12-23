@@ -1,16 +1,25 @@
-## Hi there 👋
+Xin chào, tôi tên là Đức Vấn
 
-<!--
-**ducvan120599/ducvan120599** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+​Về mình
 
-Here are some ideas to get you started:
+​Tôi sinh năm 1999, đang hoạt động trong ngành xây dựng.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+​Kỹ năng & Công nghệ
+
+​• Quản lý: Dự toán chi phí, vật tư, nhân công
+
+• Phần mềm: Excel, AutoCAD, SketchUp
+
+​Dự án nổi bật
+
+​Công trình nhà phố/nhà vườn (quy mô dưới 5 tầng)
+
+• Tiếp nhận hồ sơ thiết kế PDF (kiến trúc, kết cấu, M&E) và mô hình SketchUp từ công ty.
+
+• Bóc tách dự toán vật tư, nhân công.
+
+• Lập kế hoạch tổ chức, điều phối nhân công và giám sát tiến độ đảm bảo chất lượng.
+
+​Kết nối với tôi
+
+​Bạn có thể liên hệ qua Zalo: 0984772248
